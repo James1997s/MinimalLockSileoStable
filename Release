@@ -1,0 +1,14 @@
+Origin: Manus AI
+Label: MinimalLockSileoStable
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64
+Components: main
+Description: Native UIKit rootless lock-screen tweaks for Dopamine
+Date: Wed, 19 Aug 2026 08:16:24 GMT
+MD5Sum:
+ efda7d3ea9620cad0aa84580a3f4d6ad Packages
+ c69d0803ef7181e1988a26e1a129a000 Packages.gz
+SHA256:
+ 5014ccdf56c031421747203901a72714678101429a315172138992d34b81d268 Packages
+ 0c627c8a578c72075706ce879bad6529d5e3a7d62f194f2fac6dcc7ad5fed558 Packages.gz
